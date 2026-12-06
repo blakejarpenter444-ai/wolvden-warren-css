@@ -53,7 +53,7 @@
   #main table.border-none td.row:has(.featured-wolf) > div:nth-child(1)::before,
   #main table.border-none td.row:has(.featured-wolf) > .featured-wolf:has(img)::before{
     content:""; position:absolute; top:-17px; left:50%; width:62px; height:28px; transform:translateX(-50%); z-index:6; pointer-events:none;
-    background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 70 32'%3E%3Ccircle cx='35' cy='13' r='9' fill='%23ece6cf' stroke='%238f7843' stroke-width='1.5'/%3E%3Cg fill='%2314110a'%3E%3Cellipse cx='15' cy='25' rx='8' ry='5'/%3E%3Ccircle cx='22' cy='20' r='3.4'/%3E%3Cellipse cx='21' cy='13' rx='1.3' ry='4.6'/%3E%3Cellipse cx='24.5' cy='13.5' rx='1.2' ry='4.2'/%3E%3Cellipse cx='55' cy='25' rx='8' ry='5'/%3E%3Ccircle cx='48' cy='20' r='3.4'/%3E%3Cellipse cx='49' cy='13' rx='1.3' ry='4.6'/%3E%3Cellipse cx='45.5' cy='13.5' rx='1.2' ry='4.2'/%3E%3C/g%3E%3C/svg%3E") center / contain no-repeat;
+    background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 70 32'%3E%3Ccircle cx='35' cy='13' r='9' fill='%23ece6cf' stroke='%238f7843' stroke-width='1.5'/%3E%3Cg fill='%23d9cfa6'%3E%3Cellipse cx='15' cy='25' rx='8' ry='5'/%3E%3Ccircle cx='22' cy='20' r='3.4'/%3E%3Cellipse cx='21' cy='13' rx='1.3' ry='4.6'/%3E%3Cellipse cx='24.5' cy='13.5' rx='1.2' ry='4.2'/%3E%3Cellipse cx='55' cy='25' rx='8' ry='5'/%3E%3Ccircle cx='48' cy='20' r='3.4'/%3E%3Cellipse cx='49' cy='13' rx='1.3' ry='4.6'/%3E%3Cellipse cx='45.5' cy='13.5' rx='1.2' ry='4.2'/%3E%3C/g%3E%3C/svg%3E") center / contain no-repeat;
   }
   /* stats: first three on the right of the leader, last three on the left of the featured wolf */
   #main table.border-none td.row:has(.featured-wolf) > div:nth-child(3){ display:contents; }
@@ -84,3 +84,11 @@
 /* v1 1796598788 */
 /* v2 1796598796 */
 /* v3 1796598804 */
+
+/* leader name over the picture, like the reference layout */
+@media (min-width:768px){
+#main table.border-none{position:relative;border-radius:10px;overflow:visible}
+#main table.border-none > tbody > tr:first-child > th{position:absolute;top:34px;left:36px;z-index:7;padding:0 !important;background:none !important;border:0 !important;width:auto;height:auto}
+#main table.border-none > tbody > tr:first-child > th, #main table.border-none > tbody > tr:first-child > th a{color:#f2f5f7 !important;text-transform:uppercase;letter-spacing:.18em;font-size:1rem;text-shadow:0 2px 8px #000}
+#main table.border-none td.row:has(.featured-wolf){border-radius:10px !important}
+}
