@@ -92,3 +92,12 @@
 #main table.border-none > tbody > tr:first-child > th, #main table.border-none > tbody > tr:first-child > th a{color:#f2f5f7 !important;text-transform:uppercase;letter-spacing:.18em;font-size:1rem;text-shadow:0 2px 8px #000}
 #main table.border-none td.row:has(.featured-wolf){border-radius:10px !important}
 }
+
+/* PHONE FIXES: Wolvden's own CSS forces the page to be at least 480px wide, which is wider than most phones */
+@media (max-width:767.98px){
+  .container, #header{ min-width:0 !important; }
+  nav.navbar-status{ flex-wrap:wrap; padding-left:.4rem; padding-right:.4rem; }
+  nav.navbar-status .nav-link{ padding:.25rem .35rem !important; font-size:.88rem; }
+  ul.nav.nav-tabs{ flex-wrap:wrap; }
+  ul.nav.nav-tabs .nav-link{ letter-spacing:.04em !important; font-size:.8rem; padding:.4rem .55rem; }
+}
