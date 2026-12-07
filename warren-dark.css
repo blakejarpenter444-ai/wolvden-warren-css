@@ -40,3 +40,7 @@ table.striped tr:nth-child(odd), table.striped tr:nth-child(even){ background:tr
 .modal-content{ background:#17100f !important; color:#e6ebee; }
 .progress{ background:rgba(255,255,255,.1) !important; }
 .btn-link{ color:#9fd4c6; }
+
+/* profile + settings tables: the label cells have their own light background */
+td.left, td.left.b, .table td.left{ background:rgba(255,255,255,.06) !important; color:#e6ebee !important; }
+td.right{ background:transparent !important; }
