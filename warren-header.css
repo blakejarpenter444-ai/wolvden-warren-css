@@ -171,3 +171,16 @@
 #main .form-row.row-eq-height .card-body > a img[src*="18954175"]{ content:url("https://wolf.wolvden.com/f/4f/69/e4/4f69e4b58aaa63b3ad42062e84efb18abbd6f377.18954175.1796598225.png"); }
 #main .form-row.row-eq-height .card-body > a img[src*="18954185"]{ content:url("https://wolf.wolvden.com/f/ce/d9/6c/ced96c0bb70d9d049b3963cb91401fe3ee4bbb57.18954185.1796529572.png"); }
 #main .form-row.row-eq-height .card-body > a img{ object-fit:cover !important; object-position:50% 34% !important; }
+
+/* TITLES, CAVE CARDS, CRESTS (round 2).
+   TO UNDO: delete this block. */
+/* lowercase names for the den boxes + the sidebar quest giver; third box is now "love burrow" */
+#denCards a[href^="/dynasty"] .card-header b::after{ content:"the inlé" !important; }
+#denCards a[href^="/pack-overview"] .card-header b::after{ content:"the warren" !important; }
+#denCards a[href^="/breeding"] .card-header b::after{ content:"love burrow" !important; }
+#sidebar a[href="/melvin"] b::after{ content:"kehaar's quests" !important; }
+/* wolf cards: just the name over the picture (no age / level / stat bars underneath) */
+#main .form-row.row-eq-height .card-body > a ~ div{ display:none !important; }
+/* remove the little gold crest on top of the two header pictures */
+#main table.border-none td.row:has(.featured-wolf) > div:nth-child(1)::before,
+#main table.border-none td.row:has(.featured-wolf) > .featured-wolf:has(img)::before{ content:none !important; display:none !important; }
