@@ -6,7 +6,7 @@
 /* ---------- Den header: leader + featured wolf, side by side on a diagonal ----------
    top row:    [ leader card (wide) ] [ stats 1-3 ]
    bottom row: [ stats 4-6 ] [ featured wolf card (wide) ]                         */
-@media (min-width:768px){
+@media (min-width:0px){
   #main table.border-none td.row:has(.featured-wolf){
     display:grid !important; grid-template-columns:1fr 1.5fr 1fr; grid-auto-rows:70px; gap:8px 20px; align-items:center;
     padding:22px 18px 18px !important; background:#0e1318 !important; color:#dfe6ea; border-radius:0 0 10px 10px;
@@ -76,7 +76,7 @@
 
 
 /* override the site's own size caps on the two picture cards */
-@media (min-width:768px){
+@media (min-width:0px){
   #main table.border-none td.row:has(.featured-wolf) > div:nth-child(1) .card{ max-width:none !important; width:100% !important; }
   #main table.border-none td.row:has(.featured-wolf) > div:nth-child(1) .card-img-top,
   #main table.border-none td.row:has(.featured-wolf) > .featured-wolf img{ width:100% !important; max-width:none !important; height:100% !important; }
@@ -86,7 +86,7 @@
 /* v3 1796598804 */
 
 /* leader name over the picture, like the reference layout */
-@media (min-width:768px){
+@media (min-width:0px){
 #main table.border-none{position:relative;border-radius:10px;overflow:visible}
 #main table.border-none > tbody > tr:first-child > th{position:absolute;top:34px;left:36px;z-index:7;padding:0 !important;background:none !important;border:0 !important;width:auto;height:auto}
 #main table.border-none > tbody > tr:first-child > th, #main table.border-none > tbody > tr:first-child > th a{color:#f2f5f7 !important;text-transform:uppercase;letter-spacing:.18em;font-size:1rem;text-shadow:0 2px 8px #000}
@@ -106,7 +106,7 @@
    The site only gives a head picture here, so each wolf's full-body picture is swapped in by its ID.
    TO SHOW ANOTHER WOLF IN FULL: copy a copy of one of the two rules below, put that wolf's ID in [src*="..."],
    and use that wolf's picture link with /h/ changed to /f/. Wolves without a rule just show their whole head picture. */
-@media (min-width:768px){
+@media (min-width:0px){
   #main table.border-none td.row:has(.featured-wolf) > div:nth-child(1) .card-img-top[src*="18953277"]{ content:url("https://wolf.wolvden.com/f/0a/90/03/0a90033b0b3a02c0d04fbb5384d7b83a2695b3b7.18953277.1796514224.png"); }
   #main table.border-none td.row:has(.featured-wolf) > .featured-wolf img[src*="18954175"]{ content:url("https://wolf.wolvden.com/f/4f/69/e4/4f69e4b58aaa63b3ad42062e84efb18abbd6f377.18954175.1796598225.png"); }
   #main table.border-none td.row:has(.featured-wolf) > div:nth-child(1) .card-img-top,
@@ -122,7 +122,7 @@
 #main table.border-none table.striped tr:nth-child(4) > td.b::after{ content:"warren adults"; }
 #main table.border-none table.striped tr:nth-child(5) > td.b::after{ content:"warren kits"; }
 #main table.border-none table.striped tr:nth-child(6) > td.b::after{ content:"friths chosen"; }
-@media (min-width:768px){ #main table.border-none table.striped tr:nth-child(n+3) > td.b::after{ font-size:.82rem; } }
+@media (min-width:0px){ #main table.border-none table.striped tr:nth-child(n+3) > td.b::after{ font-size:.82rem; } }
 
 /* ALL LOWERCASE in the den header box (names, labels, values, the remove link).
    TO UNDO: delete this one rule. */
@@ -131,7 +131,7 @@
 /* TWO ILLUSTRATIONS on the den header, placed like your mockup (blue shape removed, sun kept).
    Left: dark creature with its sun, hanging off the lower-left. Right: golden rabbit with its sun, on the right edge.
    Hidden on phones, where the header stacks into one column. TO UNDO: delete this block. */
-@media (min-width:768px){
+@media (min-width:0px){
   #main table.border-none td.row:has(.featured-wolf){ position:relative; }
   #main table.border-none td.row:has(.featured-wolf)::before{
     content:""; position:absolute; left:-12px; top:34%; width:150px; height:216px; z-index:9; pointer-events:none;
@@ -141,4 +141,23 @@
     content:""; position:absolute; right:-16px; top:32%; width:150px; height:228px; z-index:9; pointer-events:none;
     background:url("https://cdn.jsdelivr.net/gh/blakejarpenter444-ai/wolvden-warren-css@5c24faf52ebf2bebd8838ab31ee60dc67408ee82/sticker-right-final.png") center / contain no-repeat;
   }
+}
+
+
+/* PHONES: show the same layout as the computer (diagonal header, both illustrations, den cards three across),
+   just scaled down to fit. TO UNDO: delete this block and put the '@media (min-width:0px)' lines above back to '(min-width:768px)'. */
+@media (max-width:767.98px){
+  html, body{ overflow-x:hidden; }
+  #main table.border-none td.row:has(.featured-wolf){ grid-template-columns:.95fr 1.6fr 1fr; grid-auto-rows:44px; gap:5px 8px; padding:16px 8px 12px !important; }
+  #main table.border-none td.row:has(.featured-wolf) > div:nth-child(1) .card-body{ padding:6px 8px 14px !important; font-size:.74rem; letter-spacing:.1em; }
+  #main table.border-none > tbody > tr:first-child > th{ top:24px; left:20px; font-size:.74rem; letter-spacing:.1em; }
+  #main table.border-none table.striped tr:nth-child(-n+2) > td.b{ font-size:.62rem; }
+  #main table.border-none table.striped tr:nth-child(n+3) > td.b::after{ font-size:.62rem !important; }
+  #main table.border-none td.row:has(.featured-wolf) > div:nth-child(3) td:last-child{ font-size:.78rem; letter-spacing:.02em; }
+  #main table.border-none td.row:has(.featured-wolf) > .featured-wolf > a:nth-of-type(2){ right:8px; bottom:6px; font-size:.74rem; letter-spacing:.1em; }
+  #main table.border-none td.row:has(.featured-wolf)::before{ left:-8px; top:36%; width:46px; height:66px; }
+  #main table.border-none td.row:has(.featured-wolf)::after{ right:-8px; top:30%; width:46px; height:70px; }
+  #denCards > div{ flex:0 0 33.3333%; max-width:33.3333%; padding-left:3px; padding-right:3px; }
+  #denCards .card-header b::after{ font-size:.66rem !important; letter-spacing:.02em; }
+  #denCards .card-header{ padding:.25rem .15rem; }
 }
