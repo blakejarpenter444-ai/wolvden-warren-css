@@ -184,3 +184,7 @@
 /* remove the little gold crest on top of the two header pictures */
 #main table.border-none td.row:has(.featured-wolf) > div:nth-child(1)::before,
 #main table.border-none td.row:has(.featured-wolf) > .featured-wolf:has(img)::before{ content:none !important; display:none !important; }
+
+/* EVERYTHING LOWERCASE on the den page (the profile page is left alone).
+   TO UNDO: delete this block. */
+body:has(#denCards), body:has(#denCards) *, body:has(#denCards) *::before, body:has(#denCards) *::after{ text-transform:lowercase !important; }
