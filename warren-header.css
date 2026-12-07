@@ -112,3 +112,14 @@
   #main table.border-none td.row:has(.featured-wolf) > div:nth-child(1) .card-img-top,
   #main table.border-none td.row:has(.featured-wolf) > .featured-wolf img{ object-fit:contain !important; object-position:50% 50% !important; background:#0b1015; }
 }
+
+/* LABEL RENAMES (all lowercase). The numbers next to them are the site's own and are not touched.
+   Rows 3-6 of the den stats box: cave slots, pack adults, pack pups, immortal wolves.
+   TO UNDO: delete this block, or change a word in quotes. */
+#main table.border-none table.striped tr:nth-child(n+3) > td.b{ font-size:0 !important; text-transform:lowercase; }
+#main table.border-none table.striped tr:nth-child(n+3) > td.b::after{ font-size:1rem; text-transform:lowercase; }
+#main table.border-none table.striped tr:nth-child(3) > td.b::after{ content:"burrows"; }
+#main table.border-none table.striped tr:nth-child(4) > td.b::after{ content:"warren adults"; }
+#main table.border-none table.striped tr:nth-child(5) > td.b::after{ content:"warren kits"; }
+#main table.border-none table.striped tr:nth-child(6) > td.b::after{ content:"friths chosen"; }
+@media (min-width:768px){ #main table.border-none table.striped tr:nth-child(n+3) > td.b::after{ font-size:.82rem; } }
