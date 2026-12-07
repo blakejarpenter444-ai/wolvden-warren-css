@@ -162,3 +162,11 @@
   #denCards .card-header b::after{ font-size:.66rem !important; letter-spacing:.02em; }
   #denCards .card-header{ padding:.25rem .15rem; }
 }
+
+/* CAVE CARDS: show each wolf's full-body picture, zoomed in to fill the card (instead of a close-up of the face).
+   The site only gives a head picture here, so each wolf is swapped by its ID: copy one rule, put the wolf's ID in [src*="..."],
+   and use that wolf's picture link with /h/ changed to /f/. Wolves without a rule show their head picture, as before.
+   TO UNDO: delete this block. */
+#main .form-row.row-eq-height .card-body > a img[src*="18954175"]{ content:url("https://wolf.wolvden.com/f/4f/69/e4/4f69e4b58aaa63b3ad42062e84efb18abbd6f377.18954175.1796598225.png"); }
+#main .form-row.row-eq-height .card-body > a img[src*="18954185"]{ content:url("https://wolf.wolvden.com/f/ce/d9/6c/ced96c0bb70d9d049b3963cb91401fe3ee4bbb57.18954185.1796529572.png"); }
+#main .form-row.row-eq-height .card-body > a img{ object-fit:cover !important; object-position:50% 34% !important; }
