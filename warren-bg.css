@@ -1,0 +1,9 @@
+/* WARREN THEME part 3: page background artwork (the artwork is the site owner's own, per them) */
+html, body.theme_default{
+  background-color:#050203 !important;
+  background-image:url("https://cdn.jsdelivr.net/gh/blakejarpenter444-ai/wolvden-warren-css@23a3e2dc6c186d8ccbe7dcd4a9868e925e22a320/background.webp") !important;
+  background-repeat:no-repeat !important;
+  background-position:center top !important;
+  background-size:100% auto !important;
+  background-attachment:scroll !important;
+}
