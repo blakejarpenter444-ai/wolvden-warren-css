@@ -102,7 +102,8 @@
   ul.nav.nav-tabs .nav-link{ letter-spacing:.04em !important; font-size:.8rem; padding:.4rem .55rem; }
 }
 
-/* FULL-BODY PICTURES in the two header cards (the card size and position are unchanged).
+/* FULL-BODY PICTURES, shown ZOOMED IN so the wolf fills the card (head and shoulders). To show the whole body instead, change cover to contain and 28% to 50%.
+   (the card size and position are unchanged).
    The site only gives a head picture here, so each wolf's full-body picture is swapped in by its ID.
    TO SHOW ANOTHER WOLF IN FULL: copy a copy of one of the two rules below, put that wolf's ID in [src*="..."],
    and use that wolf's picture link with /h/ changed to /f/. Wolves without a rule just show their whole head picture. */
@@ -110,7 +111,7 @@
   #main table.border-none td.row:has(.featured-wolf) > div:nth-child(1) .card-img-top[src*="18953277"]{ content:url("https://wolf.wolvden.com/f/0a/90/03/0a90033b0b3a02c0d04fbb5384d7b83a2695b3b7.18953277.1796514224.png"); }
   #main table.border-none td.row:has(.featured-wolf) > .featured-wolf img[src*="18954175"]{ content:url("https://wolf.wolvden.com/f/4f/69/e4/4f69e4b58aaa63b3ad42062e84efb18abbd6f377.18954175.1796598225.png"); }
   #main table.border-none td.row:has(.featured-wolf) > div:nth-child(1) .card-img-top,
-  #main table.border-none td.row:has(.featured-wolf) > .featured-wolf img{ object-fit:contain !important; object-position:50% 50% !important; background:#0b1015; }
+  #main table.border-none td.row:has(.featured-wolf) > .featured-wolf img{ object-fit:cover !important; object-position:50% 28% !important; background:#0b1015; }
 }
 
 /* LABEL RENAMES (all lowercase). The numbers next to them are the site's own and are not touched.
