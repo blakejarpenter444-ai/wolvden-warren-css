@@ -54,9 +54,9 @@ td.right{ background:transparent !important; }
   body.theme_default{ background:transparent !important; }
   body.theme_default::before{
     content:""; position:fixed; left:0; top:0; right:0; bottom:0; z-index:-1;
-    background:linear-gradient(rgba(0,0,0,.4), rgba(0,0,0,.4)), url("https://cdn.jsdelivr.net/gh/blakejarpenter444-ai/wolvden-warren-css@23a3e2dc6c186d8ccbe7dcd4a9868e925e22a320/background.webp") center top / cover no-repeat;
+    background:linear-gradient(rgba(0,0,0,.4), rgba(0,0,0,.4)), url("https://cdn.jsdelivr.net/gh/blakejarpenter444-ai/wolvden-warren-css@681b7b782517d62c350bb964ecccca94a35ccca6/background-hd.jpg") center top / cover no-repeat;
   }
-  #main, #sidebar{ background:rgba(8,6,8,.34) !important; }
+  #main, #sidebar{ background:rgba(8,6,8,.34) !important; backdrop-filter:none !important; -webkit-backdrop-filter:none !important; }
   #sidebar .card, #main .card:not(.featured-wolf), .bg-light{ background:rgba(8,6,8,.46) !important; }
   .card-header{ background:rgba(30,20,24,.55) !important; }
   nav.breadcrumb-nav, nav.breadcrumb-nav .breadcrumb{ background:rgba(8,6,8,.4) !important; }
