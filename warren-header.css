@@ -127,3 +127,18 @@
 /* ALL LOWERCASE in the den header box (names, labels, values, the remove link).
    TO UNDO: delete this one rule. */
 #main table.border-none, #main table.border-none *{ text-transform:lowercase !important; }
+
+/* TWO ILLUSTRATIONS on the den header, placed like your mockup (blue shape removed, sun kept).
+   Left: dark creature with its sun, hanging off the lower-left. Right: golden rabbit with its sun, on the right edge.
+   Hidden on phones, where the header stacks into one column. TO UNDO: delete this block. */
+@media (min-width:768px){
+  #main table.border-none td.row:has(.featured-wolf){ position:relative; }
+  #main table.border-none td.row:has(.featured-wolf)::before{
+    content:""; position:absolute; left:-12px; top:34%; width:150px; height:216px; z-index:9; pointer-events:none;
+    background:url("https://cdn.jsdelivr.net/gh/blakejarpenter444-ai/wolvden-warren-css@5c24faf52ebf2bebd8838ab31ee60dc67408ee82/sticker-left-final.png") center / contain no-repeat;
+  }
+  #main table.border-none td.row:has(.featured-wolf)::after{
+    content:""; position:absolute; right:-16px; top:32%; width:150px; height:228px; z-index:9; pointer-events:none;
+    background:url("https://cdn.jsdelivr.net/gh/blakejarpenter444-ai/wolvden-warren-css@5c24faf52ebf2bebd8838ab31ee60dc67408ee82/sticker-right-final.png") center / contain no-repeat;
+  }
+}
