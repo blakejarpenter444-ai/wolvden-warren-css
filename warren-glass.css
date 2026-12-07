@@ -1,0 +1,5 @@
+/* WARREN THEME part 4: see-through panels so the background artwork shows.
+   TO UNDO: remove this file from "CSS Files" in Den Options and Profile settings. Nothing else changes. */
+#main{background:rgba(255,255,255,.78) !important;backdrop-filter:blur(2px)}
+#sidebar{background:rgba(240,240,240,.7) !important;backdrop-filter:blur(2px)}
+#sidebar .card{background:rgba(255,255,255,.78) !important}
