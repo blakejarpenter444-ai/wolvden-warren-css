@@ -1,0 +1,42 @@
+/* WARREN THEME part 5: dark mode.
+   TO UNDO: remove this file (the 5th entry in CSS Files) from Den Options and Profile settings, then Save. */
+body.theme_default{ color:#dfe6ea; }
+#main{ background:rgba(14,10,12,.84) !important; color:#e2e8ec; }
+#sidebar{ background:rgba(9,6,8,.8) !important; color:#e2e8ec; }
+#sidebar .card, #main .card:not(.featured-wolf){ background:rgba(26,19,22,.88) !important; color:#e2e8ec; border-color:rgba(214,196,140,.22) !important; }
+.card-header{ background:rgba(44,30,35,.92) !important; color:#f1ece6 !important; border-color:rgba(214,196,140,.2) !important; }
+.bg-light{ background:rgba(26,19,22,.88) !important; color:#e2e8ec !important; }
+.border, .card, hr{ border-color:rgba(214,196,140,.22) !important; }
+
+h1, h2, h3, h4, h5, h6, p, label, td, th, li, small, .b, .text-dark{ color:#e6ebee; }
+.text-muted, .text-secondary{ color:#98a8b2 !important; }
+a{ color:#9fd4c6; }
+a:hover{ color:#ffd966; }
+#main .card-body a, #sidebar .card a{ color:#9fd4c6; }
+
+.table, .table td, .table th{ color:#e6ebee; border-color:rgba(214,196,140,.18) !important; }
+.table-striped tbody tr:nth-of-type(odd){ background:rgba(255,255,255,.045) !important; }
+.table-striped tbody tr:nth-of-type(even){ background:transparent !important; }
+table.striped tr:nth-child(odd), table.striped tr:nth-child(even){ background:transparent !important; }
+
+.breadcrumb, .breadcrumb-nav{ background:transparent !important; }
+.breadcrumb-item, .breadcrumb-item a, .breadcrumb-item.active{ color:#98a8b2 !important; }
+.nav-tabs{ border-color:rgba(214,196,140,.25) !important; }
+.nav-tabs .nav-link{ color:#9fd4c6 !important; background:transparent !important; }
+.nav-tabs .nav-link.active{ color:#fff !important; background:rgba(34,24,28,.95) !important; border-color:rgba(214,196,140,.3) rgba(214,196,140,.3) transparent !important; }
+
+.alert-info{ background:rgba(22,52,60,.85) !important; color:#d7eef2 !important; border-color:rgba(120,190,200,.35) !important; }
+.alert-success{ background:rgba(28,56,36,.85) !important; color:#d9f0de !important; border-color:rgba(120,190,130,.35) !important; }
+.alert-danger, .alert-warning{ background:rgba(66,30,28,.85) !important; color:#f6dcd8 !important; }
+.alert a, .alert-link{ color:#bfe9ef !important; }
+
+.form-control, select, textarea, input[type=text], input[type=password], input[type=number], input[type=search]{
+  background:#120d0f !important; color:#e6edf1 !important; border-color:rgba(214,196,140,.3) !important;
+}
+.form-control:focus{ border-color:#d6c48c !important; box-shadow:0 0 0 2px rgba(214,196,140,.2) !important; }
+.dropdown-menu{ background:#17100f !important; border-color:rgba(214,196,140,.25) !important; }
+.dropdown-item{ color:#e6ebee !important; }
+.dropdown-item:hover{ background:rgba(214,196,140,.14) !important; }
+.modal-content{ background:#17100f !important; color:#e6ebee; }
+.progress{ background:rgba(255,255,255,.1) !important; }
+.btn-link{ color:#9fd4c6; }
