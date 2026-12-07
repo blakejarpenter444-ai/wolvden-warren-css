@@ -8,3 +8,12 @@ html, body.theme_default{
   background-size:100% auto !important;
   background-attachment:scroll !important;
 }
+
+/* PHONES: on a narrow screen the bright part of the artwork showed through the thin strip under the top bar.
+   Keep the whole top dark like the computer view. Change .78 to adjust how dark the art is on phones. */
+@media (max-width:767.98px){
+  html, body.theme_default{
+    background-image:linear-gradient(rgba(0,0,0,.78), rgba(0,0,0,.78)), url("https://cdn.jsdelivr.net/gh/blakejarpenter444-ai/wolvden-warren-css@23a3e2dc6c186d8ccbe7dcd4a9868e925e22a320/background.webp") !important;
+  }
+  nav.breadcrumb-nav, nav.breadcrumb-nav .breadcrumb{ background:rgba(10,7,9,.92) !important; margin-bottom:0 !important; }
+}
