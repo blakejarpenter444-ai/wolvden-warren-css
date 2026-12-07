@@ -44,3 +44,21 @@ table.striped tr:nth-child(odd), table.striped tr:nth-child(even){ background:tr
 /* profile + settings tables: the label cells have their own light background */
 td.left, td.left.b, .table td.left{ background:rgba(255,255,255,.06) !important; color:#e6ebee !important; }
 td.right{ background:transparent !important; }
+
+/* PHONES: see-through panels with the artwork fixed behind them like a wallpaper.
+   Phone-only: computers keep the look they have. TO UNDO: delete this block.
+   Adjust: the .34 / .46 numbers are how solid the panels are (0 = clear, 1 = solid); the .4 is how dark the artwork is. */
+@media (max-width:767.98px){
+  html{ background-color:#050203 !important; }
+  html, body.theme_default{ background-image:none !important; }
+  body.theme_default{ background:transparent !important; }
+  body.theme_default::before{
+    content:""; position:fixed; left:0; top:0; right:0; bottom:0; z-index:-1;
+    background:linear-gradient(rgba(0,0,0,.4), rgba(0,0,0,.4)), url("https://cdn.jsdelivr.net/gh/blakejarpenter444-ai/wolvden-warren-css@23a3e2dc6c186d8ccbe7dcd4a9868e925e22a320/background.webp") center top / cover no-repeat;
+  }
+  #main, #sidebar{ background:rgba(8,6,8,.34) !important; }
+  #sidebar .card, #main .card:not(.featured-wolf), .bg-light{ background:rgba(8,6,8,.46) !important; }
+  .card-header{ background:rgba(30,20,24,.55) !important; }
+  nav.breadcrumb-nav, nav.breadcrumb-nav .breadcrumb{ background:rgba(8,6,8,.4) !important; }
+  #main, #sidebar{ text-shadow:0 1px 3px rgba(0,0,0,.9); }
+}
