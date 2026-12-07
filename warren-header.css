@@ -123,3 +123,7 @@
 #main table.border-none table.striped tr:nth-child(5) > td.b::after{ content:"warren kits"; }
 #main table.border-none table.striped tr:nth-child(6) > td.b::after{ content:"friths chosen"; }
 @media (min-width:768px){ #main table.border-none table.striped tr:nth-child(n+3) > td.b::after{ font-size:.82rem; } }
+
+/* ALL LOWERCASE in the den header box (names, labels, values, the remove link).
+   TO UNDO: delete this one rule. */
+#main table.border-none, #main table.border-none *{ text-transform:lowercase !important; }
